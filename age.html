@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>
+            Age calculator
+        </title>
+        <link rel="stylesheet" href="style.css">
+        <script src="script.js"></script>
+    </head>
+    <body>
+       <div class="container">
+        <div class="header">
+            <h1>🎂 Age Calculator</h1>
+            <p>Calculate your exact age in years, months, and days</p>
+        </div>
+
+        <div class="input-section">
+            <div class="form-group">
+                <label>Enter Your Date of Birth</label>
+                <div class="date-input">
+                    <div class="input-group">
+                        <span class="input-label">Day</span>
+                        <input type="number" id="day" placeholder="DD" min="1" max="31">
+                    </div>
+                    <div class="input-group">
+                        <span class="input-label">Month</span>
+                        <input type="number" id="month" placeholder="MM" min="1" max="12">
+                    </div>
+                    <div class="input-group">
+                        <span class="input-label">Year</span>
+                        <input type="number" id="year" placeholder="YYYY" min="1900" max="2024">
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Or use date picker</label>
+                <input type="date" id="datePicker">
+            </div>
+
+            <div class="error-message" id="errorMessage"></div>
+
+            <button id="CalculateBtn">Calculate Age</button>
+        </div>
+
+        <div class="results-section" id="resultsSection">
+            <div class="age-display">
+                <h2>You are</h2>
+                <div class="age-boxes">
+                    <div class="age-box">
+                        <span class="number" id="years">0</span>
+                        <span class="label">Years</span>
+                    </div>
+                    <div class="age-box">
+                        <span class="number" id="months">0</span>
+                        <span class="label">Months</span>
+                    </div>
+                    <div class="age-box">
+                        <span class="number" id="days">0</span>
+                        <span class="label">Days</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="details-grid">
+                <div class="detail-item">
+                    <div class="label">Total Months</div>
+                    <div class="value" id="totalMonths">0</div>
+                </div>
+                <div class="detail-item">
+                    <div class="label">Total Weeks</div>
+                    <div class="value" id="totalWeeks">0</div>
+                </div>
+                <div class="detail-item">
+                    <div class="label">Total Days</div>
+                    <div class="value" id="totalDays">0</div>
+                </div>
+                <div class="detail-item">
+                    <div class="label">Total Hours</div>
+                    <div class="value" id="totalHours">0</div>
+                </div>
+                <div class="detail-item">
+                    <div class="label">Total Minutes</div>
+                    <div class="value" id="totalMinutes">0</div>
+                </div>
+                <div class="detail-item">
+                    <div class="label">Next Birthday</div>
+                    <div class="value" id="nextBirthday">0 days</div>
+                </div>
+            </div>
+
+            <div class="birthday-alert" id="birthdayAlert" style="display: none;">
+                <div class="icon">🎉</div>
+                <div class="text">Happy Birthday! 🎂</div>
+            </div>
+        </div>
+    </div>
+
+    </body>
+</html>
